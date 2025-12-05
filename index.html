@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Caroline dos Anjos da Conceição</title> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Meu Portfólio</div>
+        <ul class="menu">
+            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#formacao">Formação</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <button id="toggle-theme">Mudar Tema</button>
+    </nav>
+
+    <section id="sobre" class="container">
+        <h1>Sobre Mim</h1>
+        <img src="minha-foto.jpg" alt="Minha Foto" class="foto-perfil">
+        <p>
+            Olá! Me chamo Caroline dos Anjos, sou natural de São Luís-MA e tenho 28 anos. Atualmente curso <strong>Tecnologia em Ciência de Dados na Uninter</strong> e atuo profissionalmente na Secretaria Adjunta de Segurança Alimentar e Nutricional (SASAN/SEDES) no Maranhão.
+        </p>
+        <p>
+            Tenho grande interesse nas áreas de <strong>Inteligência Artificial, Desenvolvimento Web e Segurança de Dados.</strong> Busco aplicar a tecnologia para otimizar processos, como a automação de documentos e gestão de dados públicos.</p> 
+            Sou uma profissional curiosa, dedicada e em constante aprendizado.
+        </p>
+    </section>
+
+    <section id="formacao" class="container">
+        <h2>Formação</h2>
+        <div class="card">
+            <h3>Tecnologia em Ciência de Dados</h3>
+            <p>Uninter - Em andamento</p>
+        </div>
+        <div class="card">
+            <h3>Outros Cursos</h3>
+            <p>Curso Técnico em Serviços Jurídicos - Em andamento</p>
+             <p>Jornanda de Inteligência Artificial (2025)</p>
+             <p>Planejamento Estratégico: aplicando PDCA e SWOT - Uninter (2025)</p>
+             <p>Mapeamento de Processos - Uninter (2025)</p>
+             <p>Estrutura e Funcionamento das Redes de Computadores (2023)</p>
+             <p>Fundamentos do Suporte Técnico (2023)</p>
+             <p>Comunicação Empresarial (2022)</p>
+             <p>Relações Pessoais e Feedback (2022)</p>
+             <p>Lei Geral de Proteção de Dados - LGPD (2021)</p>
+             
+        </div>
+
+        <div class="card">
+            <h3>Idiomas</h3>
+            <p>Português</p>
+             <p>Inglês Intermediário</p>
+             <p>Espanhol Intermediário</p>
+        </div>
+
+    </section>
+
+    <section id="portfolio" class="container"><p>
+        <h2>Portfólio</h2>
+        <p>Aqui estão alguns dos meus trabalhos:</p>
+        <div class="grid-portfolio">
+            <div class="projeto">
+                <h3>📊 Projeto Análise de Vendas</h3>
+                <p>Este é um projeto de introdução, focado em manipulação de dados e visualização básica. </p>
+                <a href="https://github.com/accaroline1997/analise-vendas-loja">Ver no GitHub</a>
+            </div>
+            <div class="projeto">
+                <h3>🤖 Bot Gerador de Certificados Automático</h3>
+                <p>Projeto de automação de tarefas utilizando Python. O script lê uma base de dados (Excel/CSV) e gera certificados personalizados em PDF para cada aluno automaticamente.</p>
+                <a href="https://github.com/accaroline1997/bot-certificados-python">Ver no GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="container">
+        <h2>Contato</h2>
+        <form id="form-contato">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="seu@email.com" required>
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="5" placeholder="Sua mensagem..." required></textarea>
+
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Desenvolvido por Caroline dos Anjos - 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
